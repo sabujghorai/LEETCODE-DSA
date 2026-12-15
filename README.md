@@ -24,6 +24,7 @@
 ## String
 |  |
 | ------- |
+| [0038-count-and-say](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0044-wildcard-matching) |
 ## Greedy
 |  |
