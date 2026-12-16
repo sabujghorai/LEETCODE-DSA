@@ -8,10 +8,9 @@
 """
 
 
-def sub_array(nums,array):
-    for i in range(len(nums)):
-        for j in range(i+1,len(nums)):
-            hash
+# def sub_array(nums,array):
+#     for i in range(len(nums)):
+#         for j in range(i+1,len(nums)):
 
 
 
@@ -19,6 +18,5 @@ def sub_array(nums,array):
 
 
 
-
-nums = [-2,1,-3,4,-1,2,1,-5,4]
-print(sub_array())
+# nums = [-2,1,-3,4,-1,2,1,-5,4]
+# print(sub_array())
