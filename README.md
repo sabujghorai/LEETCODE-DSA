@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0001-two-sum) |
+| [0047-permutations-ii](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0047-permutations-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0217-contains-duplicate) |
 ## Hash Table
@@ -21,6 +22,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0047-permutations-ii) |
 | [0217-contains-duplicate](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0217-contains-duplicate) |
 ## String
 |  |
@@ -40,4 +42,8 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Backtracking
+|  |
+| ------- |
+| [0047-permutations-ii](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
