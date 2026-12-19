@@ -1,2 +1,2 @@
-print(hash(10))
-print(hash("python"))
+
+print(three_sum(0,nums))
