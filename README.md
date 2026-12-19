@@ -8,6 +8,7 @@
 | [0047-permutations-ii](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0047-permutations-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,4 +47,8 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0047-permutations-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
