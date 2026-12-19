@@ -42,7 +42,7 @@ def two_sum(target,nums):
     for i in range(len(nums)):
         for j in range(i+1,len(nums)): # To avoid the repetation adding
             if nums[i]+nums[j] == target:
-                print(i,j) # It will print only the index
+                print(nums[i],nums[j]) # If we print only i and j then it will print only the indices
     return None
 
 nums = [1,3,2,4,5,12,6,7,8,11,14]
