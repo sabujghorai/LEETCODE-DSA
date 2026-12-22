@@ -1,6 +1,6 @@
 def is_palindrome(number):
     original = number
-    reverse = ""
+    reverse = 0
 
     while original > 0:
         remainder = original % 10
@@ -13,4 +13,4 @@ def is_palindrome(number):
     else:
         return "Is not a plindrome"
 
-print(is_palindrome("helllo"))
+print(is_palindrome(12321))
