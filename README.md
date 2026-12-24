@@ -39,6 +39,7 @@
 | [0044-wildcard-matching](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0044-wildcard-matching) |
 | [0079-word-search](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0168-excel-sheet-column-title) |
 ## Greedy
 |  |
 | ------- |
@@ -70,6 +71,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0013-roman-to-integer) |
+| [0168-excel-sheet-column-title](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0168-excel-sheet-column-title) |
 ## String Matching
 |  |
 | ------- |
