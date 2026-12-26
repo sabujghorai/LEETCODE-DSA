@@ -48,6 +48,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0044-wildcard-matching) |
+| [0050-powx-n](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0050-powx-n) |
 ## Sliding Window
 |  |
 | ------- |
@@ -71,6 +72,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0050-powx-n) |
 | [0168-excel-sheet-column-title](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0168-excel-sheet-column-title) |
 ## String Matching
 |  |
