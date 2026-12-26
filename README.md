@@ -73,6 +73,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0168-excel-sheet-column-title) |
 ## String Matching
 |  |
@@ -98,4 +99,12 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0079-word-search) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
