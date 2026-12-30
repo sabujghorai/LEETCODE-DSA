@@ -9,6 +9,7 @@
 | [0047-permutations-ii](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0047-permutations-ii) |
 | [0079-word-search](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
@@ -68,6 +69,7 @@
 | [0015-3sum](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0189-rotate-array) |
 ## Math
 |  |
 | ------- |
@@ -76,6 +78,7 @@
 | [0069-sqrtx](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/sabujghorai/LEETCODE-DSA/tree/master/0189-rotate-array) |
 ## String Matching
 |  |
 | ------- |
