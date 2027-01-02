@@ -8,13 +8,23 @@
 
 def is_prime(num):
     if num <= 1:
-        return "Not Prime"
-
-    for i in range(2,num):
+        return False
+    for i in range(2, num):
         if num % i == 0:
-            return "Not Prime"
-    return "Prime"
+            return False
 
-num = int(input("Enter Number :"))
-print(is_prime(num))
-    
+    return True
+
+
+def complete_palindrome(num):
+    if not is_prime(num):
+        return False
+    prefix = int(str(num)[0])
+    suffix = int(str(num)[-1])
+    if is_prime(prefix) and is_prime(suffix):
+        return True
+    return False
+
+
+num = int(input("Enter Number: "))
+print(complete_palindrome(num))
